@@ -142,4 +142,7 @@ I have heard about "fighting the borrow checker" in Rust. This smaller example s
 ## Chapter 09: Structs
 
 - When I first saw "Tuple Structs" I honestly didn't see the purpose but I now like to think tuple structs are good for when you want to give regular types "extra meaning" as in this is a special type of `u32`. The example they give in the book is `struct Ascii( Vec < u8 > );` this way clarifies that this specific `Vec<u8>` is meant for Ascii.  
-- 
+- > What we need is a little bit of mutable data (a `File`) inside an otherwise immutable value (the `SpiderRobot` struct). This is called **interior mutability**. Rust offers several flavors of it; we'll discuss two most straightforward types: `Cell<T>` and `RefCell<T>`, both in the `std::cell` module. 
+- `RefCell` enforces the same rules as how normal references work but they happen on *runtime* compared to *compile time*.
+
+## Chapter 10: Enums and Patterns
