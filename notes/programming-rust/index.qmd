@@ -138,3 +138,8 @@ I have heard about "fighting the borrow checker" in Rust. This smaller example s
 
 - A constant is a bit like C/C++ `#define` where the value is compiled into your code every place it's used.
 - A static is a variable that's set up before your program starts running, has a single location in memory and lasts until it exits.
+
+## Chapter 09: Structs
+
+- When I first saw "Tuple Structs" I honestly didn't see the purpose but I now like to think tuple structs are good for when you want to give regular types "extra meaning" as in this is a special type of `u32`. The example they give in the book is `struct Ascii( Vec < u8 > );` this way clarifies that this specific `Vec<u8>` is meant for Ascii.  
+- 
