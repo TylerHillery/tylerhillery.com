@@ -1,0 +1,23 @@
+---
+title: "A Month Of Rust"
+description: ""
+author: "Tyler Hillery"
+date: "2026-12-02"
+categories: []
+filters:
+  - social-share
+share:
+  permalink: "https://tylerhillery.com/blog/a-month-of-rust/"
+  description:
+  twitter: true
+  facebook: false
+  reddit: true
+  stumble: false
+  tumblr: false
+  linkedin: true
+  email: true
+  mastodon: true
+draft: true
+---
+
+------------------------------------------------------------------------
