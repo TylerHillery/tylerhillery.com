@@ -28,25 +28,23 @@ A month ago, I decided to start learning Rust. I've been "Rust curious" for a wh
 
 Personally, my Rust curiosity has stemmed from listening to [Oxide and Friends](https://oxide-and-friends.transistor.fm/), as Rust is a core part of Oxide's product/software/how they work/ (TODO: DECIDE HOW TO PHRASE THIS). I have also seen the language used in projects and domains that interest me, like databases and networking.
 
-With anything in life, it's important for me to start with why. Why learn Rust? Why do I want to learn Rust? This requires a bit of background on my programming experience.
+With anything in life, it's important for me to start with why. Why learn Rust? This requires a bit of background on my programming experience.
 
 I am not a PL person. I have always viewed programming languages as a means to an end. A tool. The first language that exposed me to programming was VBA. This was when I was a fresh college grad who majored in finance, working in a back-office investments role. VBA showed me the power of programming and how it could automate many of the manual tasks I was doing in Excel.
 
-From there, I learned Python because, from what I could tell, it was the de facto standard for beginners. (TODO: GET RID OF THIS NEXT LINE?) Then, about 10 months ago, I learned TypeScript for my new role at Supabase. Even then, I still don't feel I have my language.
+From there, I learned Python because, from what I could tell, it was the de facto standard for beginners. I have since learned TypeScript and some C. 
 
-I have never really considered myself a "Python programmer" or a "TypeScript programmer"; programming to me is programming. All languages have loops, conditionals, variables, etc. I have never really tied my identity to a programming language. (GET RID OF THIS NEXT LINE) This goes back to my earlier statement that, to me, programming languages are a tool, a tool to communicate with the computer.
+I have never really considered myself a "Python programmer" or a "TypeScript programmer"; programming to me is programming. All languages have loops, conditionals, variables, etc. I have never really tied my identity to a programming language.
 
 I have always been a pragmatic person, choosing the best tool for the job. With that said, I do feel there are some benefits for those who are deeply invested in one particular language. They become masters of the tool, they are known for something, they belong to a community. I have felt the need for something like that.
 
 Also, as someone who deeply cares about the quality of their work, it's hard not to fall in love with your tools, especially one as important as a programming language. It is how you express and communicate your ideas with the computer. The language can even shape your way of thinking and how you approach a problem.
 
-The most important things I look for in a programming language are: What are the values of the language? What are the projects people are building with this language? For Rust, it says it right on the [front page](https://rust-lang.org):
+The most important things I look for in a programming language are: The values of the language and the types of projects people are building with the language. For Rust, it says it right on the [front page](https://rust-lang.org):
 
 > A language empowering everyone to build reliable and efficient software.
 
-This is the type of software I want to be creating. (TODO: ARE THESE VALUES?) Its values of **Performance** and **Reliability** resonate with me. You can also see it reflected in industry by the types of projects Rust is being used for, from [databases](https://github.com/apache/datafusion) and [networking](https://github.com/cloudflare/pingora) to [operating systems](https://github.com/oxidecomputer/hubris) and [virtualization](https://github.com/firecracker-microvm/firecracker).
-
-(TODO: GET RID OF?) Already having experience with garbage-collected languages, I also really wanted to invest my time learning a language that doesn't have a runtime. Having a runtime that comes with a garbage collector and scheduler (for concurrency) makes it hard to use in embedded and other resource-constrained environments. Learning a language without a runtime appeals to me because you can use it anywhere, whether it's for more low-level systems programming, embedded environments, or writing more "high-level" software like web services. Going the opposite way, using a more high-level language that comes with GC, an interpreter, or its own scheduler, it's much harder to go low-level. (DON'T LOVE THIS; NEEDS AN EDIT)
+This is the type of software I want to be creating. (TODO: ARE THESE VALUES?) Its values of *performance* and *reliability* resonate with me. You can also see it reflected in industry by the types of projects Rust is being used for, from [databases](https://github.com/apache/datafusion) and [networking](https://github.com/cloudflare/pingora) to [operating systems](https://github.com/oxidecomputer/hubris) and [virtualization](https://github.com/firecracker-microvm/firecracker) where performance and reliability matter.
 
 ::: {.callout-note title="Aside" icon=false appearance="simple"}
 I often hear this joke that Rust is the language for people who "don't ship" or how it's not used in production. Anytime I see someone say something like this, it's embarrassing. All it does is show me one of two things:
@@ -56,30 +54,27 @@ I often hear this joke that Rust is the language for people who "don't ship" or 
 
 Either way, it's not a good look.
 
-I get it, there are people in the Rust community that can be overwhelming, and the "Rewrite in Rust" mantra can be tiring. Rust has currently achieved levels of hype where it can be annoying, but this happens with any hyped technology. It will pass, and honestly, I look forward to the day when Rust is perceived as "boring".
+I get it, there are people in the Rust community that can be overwhelming, and the "Rewrite in Rust" mantra can be tiring. Rust has currently achieved levels of hype where it can be annoying, but this happens with any hyped technology. It will pass, and honestly, I look forward to the day where Rust is perceived as "boring".
 :::
 
-(TODO: get rid of this? Not sure where it fits. IDK, I think it could be beneficial to transition from Rust values/projects into my experience of rounding out CS fundamentals.) When I first started programming, I never thought I would become an "expert programmer". I always thought I would be the person who would be better at finance than every programmer and better at programming than any finance person (little did I know quant finance is one of the highest-paid domains/industries/roles for programmers).
-
-(TODO: better way to say this?) Whatever I set out to do, I always want to do it to the best of my ability. I felt that to do this, I really needed to study computer science to really understand how computers work.
-
-(TODO: I personally like this but need to get it better) For the past year, I have also been rounding out my computer science knowledge, learning [C](https://beej.us/guide/bgc/), [Computer Architecture](https://tylerhillery.com/notes/digital-electronics-and-computer-arch/), [Operating Systems](https://tylerhillery.com/notes/operating-systems-three-easy-pieces/) and [Networking](https://tylerhillery.com/notes/computer-networks/).
-
-I very much like a healthy mix of bottom-up and top-down learning.
-
-(TODO: am I being repetitive here? I feel like I may have said I want to understand how computers work several times.) I found learning C and assembly to be very valuable, as it exposes you to how computers actually work. Many of the high-level languages build these abstractions to hide away these details to make it easier for the programmer to write code.
 
 ## Rust
 
-As I was wrapping up my journey of filling in those computer science gaps, I felt it was finally time to scratch that Rust itch. So over the past month, I have been spending about 30 minutes of focused time learning Rust every other day. In total, we are probably looking at like 10 hours of time. I have made my way through the first 10 chapters of the [Programming Rust, 3rd Edition](https://tylerhillery.com/notes/programming-rust/) book and 8 problems from [100 Exercises To Learn Rust](https://github.com/TylerHillery/100-exercises-to-learn-rust/tree/my-solutions).
+For the past year, I have also been rounding out my computer science knowledge, learning [C](https://beej.us/guide/bgc/), [Computer Architecture](https://tylerhillery.com/notes/digital-electronics-and-computer-arch/), [Operating Systems](https://tylerhillery.com/notes/operating-systems-three-easy-pieces/) and [Networking](https://tylerhillery.com/notes/computer-networks/).
+I found learning C and assembly to be very valuable, as it exposes you to how computers actually work. Many of the high-level languages build these abstractions to hide away these details to make it easier for the programmer to write code.
+
+
+As I was wrapping up my journey of filling in those computer science gaps, I felt it was finally time to scratch that Rust itch. So over the past month, I have made my way through the first 10 chapters of the [Programming Rust, 3rd Edition](https://tylerhillery.com/notes/programming-rust/) book and 8 problems from [100 Exercises To Learn Rust](https://github.com/TylerHillery/100-exercises-to-learn-rust/tree/my-solutions).
+
+(TODO GET RID OF THE FUCKIGN FILLERS, "I have found", "I would say",)
 
 I have found when reading the Programming Rust book that this is a book you read with your editor open to the side so you can type out the examples yourself ([my repo](https://github.com/TylerHillery/programming-rust)). I have found [rust-analyzer](https://rust-analyzer.github.io/) to be invaluable. Rust has great type inference, which means you often don't have to explicitly write out the types, but rust-analyzer will provide inline type hints to show you the inferred type. A helpful exercise I will do is read an example in the book and make note of what I believe the type of each statement will be and then type up the example to see if it matches my expectations.
 
-As I mentioned, most of my experience going into Rust comes from interpreted, GC'd languages and some C I learned for educational purposes. I will say having some C knowledge has proven to be very valuable in understanding how memory works, and I personally would recommend learning the basics before learning Rust. Rust is trying to solve many of the problems (use-after-free, double free, dereferencing null pointers, out-of-bounds indexing) you would face with languages that require manual memory management, and without running into those problems yourself, you might feel Rust is making you jump through many unnecessary hoops.
+Most of my experience going into Rust comes from interpreted, GC'd languages and some C I learned for educational purposes. I will say having some C knowledge has proven to be very valuable in understanding how memory works, and I personally would recommend learning the basics before learning Rust. Rust is trying to solve many of the problems (use-after-free, double free, dereferencing null pointers, out-of-bounds indexing) you would face with languages that require manual memory management, and without running into those problems yourself, you might feel Rust is making you jump through many unnecessary hoops.
 
-My first impression of Rust was that I was a bit surprised by how high-level this language felt for being a low-level systems language. With C, it always just felt like such a hassle to do anything because you have to do so much yourself. It's not just the language features themselves but everything around it as well. Cargo is the main tool you use to manage your Rust projects. It has everything from driving the Rust compiler to generating docs, running tests, and packaging your code into crates. With C, it's like, damn, not only do I have to learn C, but now I have to figure out what tool I want to use to build this project, what tool I want to use to format the code, and how I want to test the code. For Rust, all of that is already taken care of.
+My first impression of Rust was that I was a bit surprised by how high-level this language felt for being a low-level systems language. With C, it always just felt like such a hassle to do anything because you have to do so much yourself. It's not just the language itself but everything around it as well.
 
-When learning a language, it's hard to separate what you don't like about the language from what you're not used to. For example, one minor nit I had was that standard Rust style is to leave out `return` for the final statement in functions, leaving off the semicolon. Personally, I would rather be explicit here, but it's nothing major.
+Cargo is the main tool you use to manage your Rust projects. It has everything from running the Rust compiler,generating docs, running tests, and packaging your code. With C, not only do I have to learn C, but now I have to figure out what tool I want to use to build this project, what tool I want to use to format the code, and what library to test the code. For Rust, all of that is already taken care of.
 
 I would say the three major topics that have stood out to me so far are: the ownership model, enums, and error handling.
 
@@ -87,7 +82,7 @@ I would say the three major topics that have stood out to me so far are: the own
 
 If you have heard anything about Rust, it's probably about its steep learning curve, mainly driven by the borrow checker, which is how Rust enforces its ownership model.
 
-![](../../assets/images/rust-borrow-checker-meme.png){fig-alt="Boxing meme: the borrow checker got hands." width=65% fig-align="center"}
+![](../../assets/images/rust-borrow-checker-meme.png){fig-alt="Boxing meme: the borrow checker got hands." width=45% fig-align="center"}
 
 The main benefit you'll hear you get from Rust is that it's a memory-safe language. But how is this possible if Rust doesn't have manual memory management or a garbage collector? The Programming Rust book has a good section on these two approaches:
 
@@ -98,7 +93,12 @@ But Rust takes a different approach and asks, "Why can't we have both safety and
 
 ![](../../assets/images/rust-why-not-both-meme.png){fig-alt="A girl asks: Why don't we have both?" width=65% fig-align="center"}
 
-To do this, Rust uses this concept of ownership and borrowing. Now, in my own words, I would say Rust wants to ensure that there is one owner of something (yes, I know you can have multiple owners with `Rc` and `Arc`). Now other variables can *reference* a value owned by something else. There are two types of references: a *shared reference*, which I personally think of as a read-only reference. You are allowed to have as many read-only references as you want. To get a shared reference to a value, you use `&`, e.g. `&a` yields a shared reference to `a`'s value. The other type of reference is a *mutable reference*, which provides read and modify access to the value. No other references to that value may be "active" when you have a mutable reference. The analogy that I have in my head is akin to SQLite, where you can have multiple readers or one writer. Obviously, this analogy breaks down in many ways, but for now I think it's an okay mental model to have.
+To do this, Rust uses this concept of ownership and borrowing. Now, in my own words, I would say Rust wants to ensure that there is one owner of something (yes, I know you can have multiple owners with `Rc` and `Arc`). Now other variables can *reference* a value owned by something else. There are two types of references:
+
+- a *shared reference*, which I personally think of as a read-only reference. You are allowed to have as many read-only references as you want. To get a shared reference to a value, you use `&`, e.g. `&a` yields a shared reference to `a`'s value. 
+- a *mutable reference*, which provides read and modify access to the value. No other references to that value may be "active" when you have a mutable reference.
+
+The analogy that I have in my head is akin to SQLite, where you can have multiple readers or one writer. Obviously, this analogy breaks down in many ways, but for now I think it's an okay mental model to have.
 
 Now, my knowledge beyond this is limited. I put "active" in air quotes because that brings up the concept of lifetimes, which I am still learning about. For the most part, active to me is usually the lexical scope of the reference, but I don't think this is entirely true. I also am still confused about when I would want to transfer ownership of something versus taking a reference to something. One surprising thing to me when learning about ownership is that once ownership is moved, that original owner is uninitialized, as if it was never defined. The Programming Rust book has an excellent diagram of this concept:
 
@@ -109,23 +109,26 @@ let aside = v;  // move vector to aside
 r[0];           // bad: uses `v`, which is now uninitialized
 ```
 
-![A reference to a vector that has been moved away. Source: *Programming Rust*, 3rd Edition, Figure 5-7.](../../assets/images/rust-moved-vector.png){#fig-moved-vector width=100% fig-align="center"}
+![A reference to a vector that has been moved away. Source: *Programming Rust*, 3rd Edition, Figure 5-7.](../../assets/images/rust-moved-vector.png){#fig-moved-vector width=75% fig-align="center"}
 
 ::: {.callout-note title="Aside" icon=false appearance="simple"}
 One of my favorite things about the Programming Rust book is the diagrams it has of memory layout. Here is a good example that shows the difference between a vector and an array and how slice references are fat pointers that contain not only the pointer to the underlying value but also another value that is the size of the slice:
 
-![A vector `v` and an array `a` in memory, with slices `sa` and `sv` referring to each. Source: *Programming Rust*, 3rd Edition, Figure 3-2.](../../assets/images/rust-vector-array-slices.png){#fig-vector-array-slices width=100% fig-align="center"}
+![A vector `v` and an array `a` in memory, with slices `sa` and `sv` referring to each. Source: *Programming Rust*, 3rd Edition, Figure 3-2.](../../assets/images/rust-vector-array-slices.png){#fig-vector-array-slices width=75% fig-align="center"}
 :::
 
-I am still struggling through writing code at the moment, often finding myself moving ownership inside a function when what I really wanted to do was take a reference. Luckily, I will say one amazing feature of Rust is the error messages. As I mentioned, I use rust-analyzer as well, so anytime I make an error like this, I will get the red squiggles. On hover, I am greeted with some of the best error messages I have ever seen from a piece of software, kindly letting me know what is wrong and a recommended fix.
+I am still struggling through writing code at the moment, often finding myself moving ownership inside a function when what I really wanted to do was take a reference. Luckily, I will say one amazing feature of Rust is the error messages. Here is an example: 
 
-![](../../assets/images/rust-moved-value-error.png){fig-alt="Rust error E0382: use of moved value, with a suggestion to clone it." width=100% fig-align="center"}
+![](../../assets/images/rust-moved-value-error.png){fig-alt="Rust error E0382: use of moved value, with a suggestion to clone it." width=75% fig-align="center"}
+
+You can tell a create deal of thought, care and effort went into these error messages.
 
 ### Enums and Error Handling
 
 I have used enums before Rust, but these aren't your granddad's enums. Rust enums are much more akin to what I know as discriminated unions in TypeScript. This is where you have one "kind" field that informs you what the rest of the type contains. The enum can only be one of its variants, and you have to first verify its kind so you know the type you have access to:
 
 ```ts
+// TypeScript
 type NetworkLoadingState = 
   | { status: "loading"}
   | { status: "failed", code: number} 
@@ -135,6 +138,7 @@ type NetworkLoadingState =
 The same in Rust would be:
 
 ```rust
+// Rust 
 enum NetworkLoadingState {
   Loading,
   Failed(u32),
@@ -142,7 +146,9 @@ enum NetworkLoadingState {
 }
 ```
 
-So the "kind" field is `status` in the TypeScript example, but in Rust, the kind is the name of the enum variant and is effectively built into the way you define enum types. Now this is important because enums are everywhere in Rust. The two most common ones you'll see are the `Option<T>` and `Result<T, E>` types, which is why enums and error handling go hand in hand.
+So the "kind" field is `status` in the TypeScript example, but in Rust, the kind is the name of the enum variant and is effectively built into the way you define enum types.
+
+Now this is important because enums are everywhere in Rust. The two most common ones you'll see are the `Option<T>` and `Result<T, E>` types, which is why enums and error handling go hand in hand.
 
 ```rust
 enum Option<T> {
