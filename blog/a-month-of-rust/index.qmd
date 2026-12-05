@@ -24,7 +24,7 @@ draft: false
 
 ## Background
 
-A month ago, I decided to start learning Rust. I've been "Rust curious" for a while, and it's been on my list to learn for sometime now. It's hard not to hear about Rust with all the "rewrites in Rust" happening.
+A month ago, I decided to start learning Rust. I've been "Rust curious" for a while, and it's been on my list to learn for some time now. It's hard not to hear about Rust with all the "rewrites in Rust" happening.
 
 With anything in life, it's important for me to start with why. Why learn Rust?
 
@@ -32,7 +32,7 @@ I am not a PL person. I have always viewed programming languages as a means to a
 
 From there, I learned Python because, from what I could tell, it was the de facto standard for beginners. I have since learned TypeScript and some C. 
 
-I have never really considered myself a "Python programmer" or a "TypeScript programmer"; programming to me is programming. All languages have loops, conditionals, variables, etc. I believe in choosing the right tool for the job and the same goes for programmings languages. 
+I have never really considered myself a "Python programmer" or a "TypeScript programmer"; programming to me is programming. All languages have loops, conditionals, variables, etc. I believe in choosing the right tool for the job and the same goes for programming languages.
 
 With that said, I do see the benefits for those who are deeply invested in one particular language. They become masters of the language to the point where the language itself just disappears and it's just the way they think.
 
@@ -62,7 +62,7 @@ For the past year, I have also been rounding out my computer science knowledge, 
 
 As I was wrapping up my journey of filling in these computer science gaps, I felt it was finally time to scratch that Rust itch. So over the past month, I have made my way through the first 10 chapters of the [Programming Rust](https://tylerhillery.com/notes/programming-rust/) book and 8 problems from [100 Exercises To Learn Rust](https://github.com/TylerHillery/100-exercises-to-learn-rust/tree/my-solutions).
 
-I have found when reading the Programming Rust book, this is a book best read with your editor open to the side so you can type out the examples yourself ([my repo](https://github.com/TylerHillery/programming-rust)). Also, the [rust-analyzer](https://rust-analyzer.github.io/) is a must have to me. 
+I have found when reading the Programming Rust book, this is a book best read with your editor open to the side so you can type out the examples yourself ([my repo](https://github.com/TylerHillery/programming-rust)). Also, the [rust-analyzer](https://rust-analyzer.github.io/) is a must have to me.
 
 Rust has great type inference, which means you often don't have to explicitly write out the types, but rust-analyzer will provide inline type hints to show you the inferred type. A helpful exercise I will do is read an example in the book and make note of what I believe the type of each statement will be and then write up the example to see if it matches my expectations.
 
@@ -70,7 +70,7 @@ Having some C knowledge has proven to be helpful in learning Rust. Rust is tryin
 
 My first impression of Rust was that I was a bit surprised by how high-level this language felt for being a low-level systems language. With C, it always felt like such a hassle to do anything because you have to do so much yourself. It's not just the language itself but everything around it as well.
 
-Cargo is the main tool you use to manage your Rust projects. It has everything from running the Rust compiler, generating docs, running tests, and packaging your code. With C, not only do I have to learn C, but now I have to figure out what tool I want to use to build compile my project, what tool I want to use to format the code, and what library to test the code and so on. For Rust, all of that is already taken care of.
+Cargo is the main tool you use to manage your Rust projects. It has everything from running the Rust compiler, generating docs, running tests, and packaging your code. With C, not only do I have to learn C, but now I have to figure out what tool I want to use to build my project, what tool I want to use to format the code, and what library to use to test the code and so on. For Rust, all of that is already taken care of.
 
 I would say the three major topics that have stood out to me so far are: the ownership model, enums, and error handling.
 
@@ -80,7 +80,7 @@ If you have heard anything about Rust, it's probably about its steep learning cu
 
 ![](../../assets/images/rust-borrow-checker-meme.png){fig-alt="Boxing meme: the borrow checker got hands." width=45% fig-align="center"}
 
-The main benefit you'll hear you get from Rust is that it's a memory-safe language. But how is this possible if Rust doesn't make you manual manage memory or have a garbage collector? The Programming Rust book has a good section on these two approaches:
+The main benefit you'll hear you get from Rust is that it's a memory-safe language. But how is this possible if Rust doesn't make you manually manage memory or have a garbage collector? The Programming Rust book has a good section on these two approaches:
 
 > - The “Safety First” camp uses garbage collection to manage memory, automatically freeing objects when all reachable pointers to them are gone. This eliminates dangling pointers by simply keeping the objects around until there are no pointers to them left to dangle. Most modern languages fall in this camp from Python, JavaScript, and Ruby to languages like Java, C#, and Haskell. Relying on garbage collection means relinquishing control over exactly when objects get freed to the collector. In general, garbage collectors are surprising beasts, and understanding why memory wasn’t freed when you expected can be challenging.
 > - The “Control First” camp leaves you in charge of freeing memory. Your program’s memory consumption is entirely in your hands, but avoiding dangling pointers also becomes your concern. C and C‍++ are the only mainstream languages in this camp. This is great if you never make mistakes, but evidence suggests that eventually you will. Pointer misuse has been a common culprit in reported security problems for as long as that data has been collected.
@@ -98,7 +98,7 @@ The analogy I have in my head is similar to SQLite, where you can have multiple 
 
 My knowledge beyond this is limited. I put "active" in air quotes because that brings up the concept of lifetimes, which I am still learning about. For the most part, active to me is usually the lexical scope of the reference, but I don't think this is entirely true. I also am still confused about when I would want to transfer ownership of something versus taking a reference to something. 
 
-One surprising thing to me when learning about ownership is once ownership is moved, that original owner is uninitialized, as if it that variable was never defined. The Programming Rust book has an excellent diagram of this concept:
+One surprising thing to me when learning about ownership is once ownership is moved, that original owner is uninitialized, as if that variable was never defined. The Programming Rust book has an excellent diagram of this concept:
 
 ```rust
 let v = vec![4, 8, 19, 27, 34, 10];
@@ -110,7 +110,7 @@ r[0];           // bad: uses `v`, which is now uninitialized
 ![A reference to a vector that has been moved away. Source: *Programming Rust*, 3rd Edition, Figure 5-7.](../../assets/images/rust-moved-vector.png){#fig-moved-vector width=75% fig-align="center"}
 
 ::: {.callout-note title="Aside" icon=false appearance="simple"}
-One of my favorite things about the Programming Rust book is the diagrams it has of memory layout. Here is a good example that shows the difference between a vector and an array and how slice references are fat pointers that contain not only the pointer to the underlying value but also another value that is the size of the slice:
+One of my favorite things about the Programming Rust book is the diagrams it has of memory layout. Here is a good example that shows the difference between a vector and an array and how slice references are fat pointers that contain not only the pointer to the underlying value but also another value that is the length of the slice:
 
 ![A vector `v` and an array `a` in memory, with slices `sa` and `sv` referring to each. Source: *Programming Rust*, 3rd Edition, Figure 3-2.](../../assets/images/rust-vector-array-slices.png){#fig-vector-array-slices width=75% fig-align="center"}
 :::
@@ -119,7 +119,7 @@ I am still struggling through writing code at the moment, often finding myself m
 
 ![](../../assets/images/rust-moved-value-error.png){fig-alt="Rust error E0382: use of moved value, with a suggestion to clone it." width=75% fig-align="center"}
 
-You can tell a create deal of thought, care and effort went into these error messages.
+You can tell a great deal of thought, care and effort went into these error messages.
 
 ### Enums and Error Handling
 
@@ -168,10 +168,10 @@ Rust has no concept of exceptions; instead, if your function can result in an er
 
 I am still getting used to this way of writing code, but I have to say I can see why people like it so much. Especially with Rust's support for pattern matching, it makes it very easy to match on each variant of the enum.
 
-Rust also has some nice syntactic sugar like `?`, which, for the `Option` type, will return `None`, and for `Result`, will return the `Err(E)` variant. It's effectively shorthand for writing the match condition for both variants and returning the value.
+Rust also has some nice syntactic sugar like `?`, which extracts the value from `Some` or `Ok` and lets execution continue. For `None` or `Err`, it returns early from the enclosing function, propagating the absence or error. It's effectively shorthand for matching on both variants and either extracting the value or returning early.
 
 ## Closing Thoughts
 
 I have really only scratched the surface of Rust, but so far I am impressed. Many of the ideas in Rust aren't necessarily new; algebraic data types and error handling have been around in other, mainly functional, programming languages for a while. Also, there was historical precedent around ownership and borrowing before Rust. What I actually appreciate, and what is novel about Rust to me, is how the creators have learned from its predecessors and were able to blend many of these features together in a cohesive and novel way.
 
-I can see why Rust has cultivated this hype level. It's safe, performant and comes with excellent tooling. It really seems you can have your cake and eat it too. But I don't want to get ahead of myself. It's clear that I am still in the honeymoon phase and we all no there are no [silver bullets](https://www.cs.unc.edu/techreports/86-020.pdf) in the software engineering, only tradeoffs.
+I can see why Rust has cultivated this hype level. It's safe, performant and comes with excellent tooling. It really seems you can have your cake and eat it too. But I don't want to get ahead of myself. It's clear that I am still in the honeymoon phase and we all know there are no [silver bullets](https://www.cs.unc.edu/techreports/86-020.pdf) in software engineering, only tradeoffs.
