@@ -2,7 +2,7 @@
 title: "Programming Rust, 3rd Edition"
 description: "My notes on [Programming Rust, 3rd Edition](https://www.amazon.com/dp/1098176235) by Jim Blandy, Jason Orendorff, and Leonora F. S. Tindall"
 author: "Tyler Hillery"
-date: "2026-11-23"
+date: "2026-12-07"
 image: "./cover.jpg"
 filters:
     - social-share
@@ -146,3 +146,14 @@ I have heard about "fighting the borrow checker" in Rust. This smaller example s
 - `RefCell` enforces the same rules as how normal references work but they happen on *runtime* compared to *compile time*.
 
 ## Chapter 10: Enums and Patterns
+
+## Chapter 11: Traits and Generics
+
+- Traits are very similar to *interfaces* or *abstract base classes* in other languages. They describe the various methods a type must implement for a type to "have that trait" for lack of better words. 
+- A trait can also a define a *default implementation method* so if a type implements a trait by doesn't define an implementations for a method it will use the default.
+- The biggest thing for me was learning about when to use `dyn` vs generic functions. When implementing a function you can have it take in a generic type that is required to have implemented certain traits, these requirements are called *bounds*. Now the main difference between `dyn` vs a generic function is with dyn there is extra runtime costs associated with the function call. The dyn reference is a fat pointer that not only contains a reference to data but it also contains a *vptr* to the vtable where it the definition of the function is for that specific type. In general I think dyn is best used when you want to operate on a collection of types that implement a certain trait, because the size of the types that implement the trait may differ you but for example lets say you have a `Vec<Box<dyn Write>>` each element contains a data pointer and vtable pointer.
+- `dyn` can also reduce binary size. Generic functions may general specialized versions for each concrete type they're used with a process called **monomorphization**. A function accepting &dyn Trait can instead share one implementation across different types, selecting the appropriate trait methods at runtime. 
+- Also with `dyn` you are can only be bounded to one trait (excluding auto traits and subtraits).
+- `Self` type is not `dyn` compatible because it can't properly type check the code. 
+- To implement a sub trait you also must implement the supertrait
+- Holy shit this chapter took me a couple of passes to really take it all in.
