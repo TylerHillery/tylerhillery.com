@@ -1,0 +1,29 @@
+---
+title: "Two Months Of Rust"
+description: ""
+author: "Tyler Hillery"
+date: "2027-01-05"
+categories: []
+filters:
+  - social-share
+share:
+  permalink: "https://tylerhillery.com/blog/two-months-of-rust/"
+  description:
+  twitter: true
+  facebook: false
+  reddit: true
+  stumble: false
+  tumblr: false
+  linkedin: true
+  email: true
+  mastodon: true
+draft: true
+---
+
+------------------------------------------------------------------------
+
+## Random thoughts for next post just throwing them down here for now
+
+OK, so the last blog post left off with me saying I did 10 chapters and eight problems from the exercise exercises and learning rust.  so the eighth problem was overflow and underflow for the exercisesises. The 10th chapter was in enums and patternsrns.
+
+.hc eht ni trrhe p  ey likllaer .dna.ffuts rehto fo hhcnub a dna .gnidao.revo rotarepo.sgniht ynam os rof de usera sstiart.egaugnal margorp tsur eht ot.l.noitadnuof yrev si ti e likelef I eesuaceb metsys ait traitissuR eht si tsop golb txen ym ttoba etirw ot yrt annaw I tniop rojam eee Oodt  where it talks about like reverse engineering bound or basically you try to implement a function and you keep on just resolving the errors. The compiler keeps telling you have until you implement it right balance you need for a particular function.. who
