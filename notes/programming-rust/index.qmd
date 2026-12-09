@@ -157,3 +157,10 @@ I have heard about "fighting the borrow checker" in Rust. This smaller example s
 - `Self` type is not `dyn` compatible because it can't properly type check the code. 
 - To implement a sub trait you also must implement the supertrait
 - Holy shit this chapter took me a couple of passes to really take it all in.
+
+## Chapter 12: Operator Overloading
+
+If I were to sum up operator overloading is that it's all done through traits from the `std::ops` module. You implement the trait you can overload the operator. The end.
+
+## Chapter 13: Utility Traits
+
