@@ -1,0 +1,27 @@
+---
+title: "Computer Systems: A Programmer's Perspective, 3rd Edition"
+description: "My notes on [Computer Systems: A Programmer's Perspective](https://csapp.cs.cmu.edu/) by Randal E. Bryant and David R. O'Hallaron"
+author: "Tyler Hillery"
+date: "2026-12-09"
+image: "./cover.jpg"
+filters:
+    - social-share
+share:
+    permalink: "https://tylerhillery.com/notes/csapp"
+    description:
+    twitter: true
+    facebook: false
+    reddit: true
+    stumble: false
+    tumblr: false
+    linkedin: true
+    email: true
+    mastodon: true
+categories: [Technical Books, In Progress]
+---
+
+------------------------------------------------------------------------
+
+# Notes
+
+- [Repo to follow along with code examples](https://github.com/TylerHillery/csapp)
