@@ -180,12 +180,19 @@ share:
 :::
 
 ::: {.callout-note appearance="minimal" collapse=true title="Conferences 👥"} 
+- [TokioConf](https://www.tokioconf.com/)
+- [Pragmatic Summit](https://www.pragmaticsummit.com/)
+- [Bug Bash](https://antithesis.com/bugbash/dc/2027/)
+- [EuroRust](https://eurorust.eu/)
+- [Linux Plumbers Conference](https://lpc.events/)
+- [Netdev – The Technical Conference on Linux Networking](https://netdevconf.info/)
+- [ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)](https://www.asplos-conference.org/)
 - [Hot Chips](https://hotchips.org/)
 - [International Symposium on Computer Architecture (ISCA)](https://iscaconf.org/)
 - [IEEE/ACM International Symposium on Microarchitecture®](https://microarch.org/)
 - [Design Automation Conference (DAD)](https://dac.com/2026)
 - [RISC-V Summit](https://riscv.org/community/risc-v-summits/)
-- [USENIX Symposium on Networked Systems Design and Implementation (NSDI)](https://www.usenix.org/conferences/byname/179)
+- [USENIX Symposium on Networked Systems Design and Implementation (NSDI)](https://www.usenix.org/conferences/byname/178)
 - [Operating Systems Design and Implementation (OSDI)](https://www.usenix.org/conferences/byname/179)
 - [Open Compute Project Global Summit](https://www.opencompute.org/summit/global-summit)
 - [Open Source Firmware Conference](https://opensourcefirmware.foundation/events/)
@@ -207,17 +214,10 @@ share:
 - [SRECON](https://www.usenix.org/conference/srecon)
 - [QCon](https://qconferences.com/)
 - [GoTo](https://gotopia.tech/)
-- [LambdaConf](https://www.lambdaconf.us/)
 - [PyCon US](https://us.pycon.org/)
 - [GopherCon](https://www.gophercon.com/)
 - [RustConf](https://rustconf.com/)
-- [JSNation](https://jsnation.com/)
-- [JSConf](https://events.linuxfoundation.org/jsconf-north-america/)
-- [SquiggleConf](https://squiggleconf.com/)
-- [Local First Conference](https://www.localfirstconf.com/)
-- [Data Council](https://www.datacouncil.ai/)
 - [DuckCon](https://duckdb.org/events/)
-- [Current](https://current.confluent.io/)
 :::
 
 ::: {.callout-note appearance="minimal" collapse=true title="Tweets 🐦"} 
