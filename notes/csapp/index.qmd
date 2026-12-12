@@ -25,3 +25,7 @@ categories: [Technical Books, In Progress]
 # Notes
 
 - [Repo to follow along with code examples](https://github.com/TylerHillery/csapp)
+
+# Chapter 01: A Tour of Computer Systems
+
+- 

@@ -164,3 +164,6 @@ If I were to sum up operator overloading is that it's all done through traits fr
 
 ## Chapter 13: Utility Traits
 
+## Chapter 14: Closures
+
+## Chapter 15: Iterators
