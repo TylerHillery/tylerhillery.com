@@ -30,12 +30,14 @@ share:
 # Favorites
 
 ::: {.callout-note appearance="minimal" collapse=true title="Talks 🗣️"} 
+- [USENIX ATC ’21/OSDI ’21 Joint Keynote: It’s Time for Operating Systems to Rediscover Hardware by Timothy Roscoe](https://www.youtube.com/watch?v=36myc8wQhLo)
 - [ASPLOS Keynote: The Golden Age of Compiler Design in an Era of HW/SW Co-design by Dr. Chris Lattner](https://www.youtube.com/watch?v=4HgShra-KnY)
-- [RailsConf 2021_ Keynote: Bryan Cantrill - Hardware/Software Co-design: The Coming Golden Age](https://youtube.com/watch?v=jSE9fXgiqig&is=jOApZ9PVLd5HuQWi)
+- [RailsConf 2021 Keynote: Hardware/Software Co-design: The Coming Golden Age by Bryan Cantrill](https://www.youtube.com/watch?v=nY07zWzhyn4)
+- [Is It Time to Rewrite the Operating System in Rust? by Bryan Cantrill](https://www.youtube.com/watch?v=HgtRAbE1nBM)
+- [I Have Come to Bury the BIOS, Not to Open It: The Need for Holistic Systems by Bryan Cantrill](https://www.youtube.com/watch?v=cWDDx74s090)
 - [PyCon 2014: Discovering Python by David Beazley](https://www.youtube.com/watch?v=RZ4Sn-Y7AP8)
 - [The Summer of Rust](https://youtu.be/YKv_IDN0zCA?si=NfIPPYvK5PPfM9V3)
 - [Bryan Cantrill on Jails and Solaris Zones](https://youtu.be/hgN8pCMLI2U?si=V8LFUTtzLSl3jfcx)
-- [Is It Time to Rewrite the Operating System in Rust? by Bryan Cantrill](https://www.infoq.com/presentations/os-rust/)
 - [A Wardrobe for the Emperor: Stitching practical bias into systems software research by Bryan Cantrill](https://www.youtube.com/watch?v=gAEiXWO44bQ)
 - [Debugging Under Fire: Keep your Head when Systems have Lost their Mind • Bryan Cantrill • GOTO 2017](https://www.youtube.com/watch?v=30jNsCVLpAE)
 - [Monktoberfest 2016: Bryan Cantrill - Oral Tradition in Software Engineering](https://www.youtube.com/watch?v=4PaWFYm0kEw&t=2s)
